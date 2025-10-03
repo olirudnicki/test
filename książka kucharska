@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Spin-off z "Projekt: Książka kucharska"</title>
+        <meta charset="utf-8">
+        <style>
+        </style>
+    </head>
+    <body>
+       
+        <h1>Chinese Recipe Book</h1>
+        
+        
+        
+        <h2 id="przepis1">Przepis #1</h2>
+        
+        <ul>
+            <li>Czas przygotowania: 1hour 15min.</li>
+            <li>Ilośc dań: 4</li>
+        </ul>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Składniki</th>
+                    <th>Ilość</th>
+                </tr>
+                <tr>
+                    <td>  Pierś z kurczaka</td>
+                    <td> 4</td>
+                </tr>
+                <tr>
+                    <td> Czerwona papryka</td>
+                    <td> 2
+                </tr>
+                <tr>
+                    <td> Papryczki Chillie</td>
+                    <td> 1</td>
+                </tr>
+                <tr>
+                    <td> Cebula</td>
+                    <td> 1</td>
+                </tr>
+                <tr>
+                    <td>Mąka</td>
+                    <td> 1 kg </td>
+                </tr>
+                <tr>
+                    <td>Olej</td>
+                    <td> 1 l</td>
+                    
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+        
+        <p><strong>Krok 1:</strong> Pokrój papryke na kawałki.
+</p>
+      <p><strong>Krok 2:</strong>
+      Pokrój papryke Cillie i dodaj wszytko na patelnie z małą ilościa rozgrzanego oleju. </p>
+      <p><strong>Krok 3:</strong>
+       Pokrój kurczaka na małe kawałki i przypraw dowolnymi przyprawami.</p>
+       <p><strong>Krok 4:</strong>
+      Gdy papryki się lekko przysmarzą wrzuć przyprawionego kurczaka. </p>
+      <p><strong>Krok 5:</strong>
+      Smaż kurczaka aż bedzie gotowy. </p>
+      <p><strong>Krok 6:</strong>
+      Nastepnie dodaj łyżke sosu sojowego i wymieszaj</p>
+      <p><strong>Krok 7:</strong>
+     Podawaj gotowe na tależu. </p>
+     
+     
+     <h2> Przepis #2 </h2>
+     <ul>
+         <li> Czas przygotowania: 30 minut </li>
+         <li> Ilość dań 2 </li>
+     </ul>
+     
+     <table>
+         <thead>
+             <tr>
+                 <th>Składniki</th>
+                 <th> ilośc</th>
+             </tr>
+             <tr>
+                 <td>Ryż</td>
+                 <td> 1 kg</td>
+             </tr>
+             <tr>
+                 <td>Jajka</td>
+                 <td> 3</td>
+             </tr>
+             <tr>
+                 <td>Sos sojowy</td>
+                 <td> 1 łyżka</td>
+             </tr>
+         </thead>
+     </table>
+     
+     <p><strong>Krok 1:</strong> Ugotuj ryż</p>
+     <p><strong>Krok 2:</strong> Dodaj ugotowany ryż na patelnie z olejem.</p>
+     <p><strong>Krok 3:</strong> Do ryży dodaj jajka i mieszaj intensywnie.</p>
+     <p><strong>Krok 4:</strong> Do patelni dodaj przyprawy do wyboru i sos sojowy.</p>
+     <p><strong>Krok 5:</strong> Podawaj na tależu gdy bedzie gotowe.</p>
+     
+     <h2> Przepis #3</h2>
+     <ul>
+         <li>Czas przygotowania: 25 min.</li>
+         <li> ilośc dan 2 </li>
+     </ul>
+<table>
+    <thead>
+        <tr>
+            <th> Składniki</th>
+            <th>Ilośc</th>
+        </tr>
+        <tr>
+            <td>Makaron ryżowy</td>
+        </tr>
+        <tr>
+        <td> sos sojowy</td>
+        <td> 2 łyżki</td>
+        </tr>
+        <tr>
+            <td>cebula</td>
+            <td> 1 </td>
+        </tr>
+    </thead>
+</table>
+        <p><strong>Krok 1:</strong> Pokrój cebule na kawałki.</p>
+        <p><strong>Krok 2:</strong> ugotuj makaron na aldente.</p>
+        <p><strong>Krok 3:</strong> Dodaj marakon i cebule na patelnie z rozgrznym olejem.</p>
+        <p><strong>Krok 4:</strong> Dodaj do potrawy sos sojowy.</p>
+        <p><strong>Krok 5:</strong> Wymieszaj wszytko razem i przypraw solą i pieprzem.</p>
+        <p><strong>Krok 6:</strong> Gotową potrawę podawaj na tależu.</p>
+        <h3>Źródła:</h3>
+        
+        <ol>
+            <li><a href="https://www.bbcgoodfood.com/recipes/sweet-sour-chicken">Przepis #1</a></li>
+            <li><a href="https://healthynibblesandbits.com/easiest-egg-fried-rice/">Przepis #2</a></li>
+            <li><a href="https://www.kwestiasmaku.com/przepis/makaron-sojowy-smazony-z-kurczakiem-i-warzywami">Przepis #3</a></li>
+            
+        </ol>
+        
+    <p><strong>KONIEC</strong></p>
+    
+    </body>
+</html>
